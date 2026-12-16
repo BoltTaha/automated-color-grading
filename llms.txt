@@ -1,0 +1,15 @@
+# Automated Color Grading
+
+> Python computer vision tool that transfers the color appearance of a reference image to another image.
+
+Uses Reinhard-style statistical color transfer. The README explains the method, inputs and examples.
+
+## Project sources
+- [Repository README](https://github.com/BoltTaha/automated-color-grading#readme)
+- [Portfolio case study](https://muhammadtaha.app/projects/automated-color-grading)
+
+## Author and portfolio
+- [Muhammad Taha (BoltTaha)](https://github.com/BoltTaha): Computer Vision & Video Intelligence Engineer.
+- [Portfolio and professional links](https://muhammadtaha.app/)
+- [Portfolio text index](https://muhammadtaha.app/llms.txt)
+- [Public repository index](https://github.com/BoltTaha/BoltTaha/blob/main/llms.txt)
